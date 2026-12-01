@@ -6,84 +6,135 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfólio - Paulo Bueno</title>
   <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
 </head>
 
 <body>
   <!-- Cabeçalho -->
   <header>
-    <div class="logo">Paulo<span>Bueno</span></div>
+    <a class="logo" href="#inicio" aria-label="Paulo Bueno, início">pb<span>.</span></a>
     <nav>
       <ul>
         <li><a href="#inicio">Início</a></li>
         <li><a href="#sobre">Sobre</a></li>
         <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#academicos">Acadêmicos</a></li>
         <li><a href="#contato">Contato</a></li>
       </ul>
     </nav>
     <!-- Botão Dark Mode -->
-    <button id="darkModeToggle">🌙</button>
+    <button id="darkModeToggle" type="button" aria-label="Ativar modo escuro" aria-pressed="false">◐</button>
   </header>
 
-  <!-- Seção inicial -->
+  <main>
   <section id="inicio" class="hero">
-    <div class="logo-container">
-      <img src="./img/img3.jpg" id="perfil" alt="Foto Paulo">
+    <div class="hero-copy">
+      <p class="location">Jacareí, São Paulo</p>
+      <h1>Paulo <em>Bueno.</em></h1>
+      <p class="intro">Desenvolvedor de Software Multiplataforma em formação na Fatec Jacareí.</p>
+      <div class="actions"><a href="#projetos" class="btn">Ver projetos <span aria-hidden="true">↓</span></a><a class="official" href="https://fatec-jacarei-dsm-portfolio.github.io/ra2581392323036/">Portfólio oficial ↗</a></div>
     </div>
-    <h1>Olá, eu sou o <span>Paulo.</span></h1>
-    <p>Desenvolvedor de Software Multiplataformas em formação.</p>
-    <a href="#projetos" class="btn">Ver Projetos</a>
+    <figure class="portrait"><img src="./img/img3.jpg" alt="Retrato de Paulo Bueno" width="405" height="469"></figure>
   </section>
 
+  <div class="profile-grid">
   <!-- Sobre -->
   <section id="sobre" class="sobre">
     <h2>Sobre Mim</h2>
-    <p>Militar da Força Aérea Brasileira e estudante de Desenvolvimento de Software Multiplataformas na FATEC Jacareí,
-      atualmente no 4º Semestre.</p>
+    <p>Sou militar da Força Aérea Brasileira e estudante do 6º semestre de Desenvolvimento de Software Multiplataforma na Fatec Jacareí.</p>
     <p>Nascido e criado em Jacareí-SP.</p>
   </section>
 
+  <section id="formacao" class="formacao">
+    <h2>Formação acadêmica</h2>
+    <p><strong>Tecnologia em Desenvolvimento de Software Multiplataforma</strong></p>
+    <p>Fatec Jacareí — Faculdade de Tecnologia Professor Francisco de Moura</p>
+    <p>Ingresso no 1º semestre de 2024 · 6º semestre em andamento</p>
+  </section>
+
+  </div>
   <!-- Tecnologias -->
   <section id="tecnologias" class="tecnologias">
-    <h2>Tecnologias estudadas e trabalhadas:</h2>
+    <h2>Tecnologias</h2>
     <div class="icons">
-      <i class="fab fa-react" title="React"></i>
-      <i class="fab fa-js-square" title="JavaScript"></i>
-      <i class="fab fa-node" title="Node.js"></i>
-      <i class="fas fa-database" title="MongoDB"></i>
-      <i class="fab fa-html5" title="HTML5"></i>
-      <i class="fab fa-css3-alt" title="CSS3"></i>
-      <i class="devicon-postgresql-plain colored" title="PostgreSQL"></i>
-      <i class="devicon-react-original colored" title="React Native"></i>
-      <i class="devicon-c-plain colored" title="C"></i>
-      <i class="devicon-figma-plain colored" title="Figma"></i>
-      <i class="devicon-trello-plain colored" title="Trello"></i>
+      <span>Python</span>
+      <span>pandas</span>
+      <span>NumPy</span>
+      <span>scikit-learn</span>
+      <span>Google Colab</span>
+      <span>React</span>
+      <span>JavaScript</span>
+      <span>Node.js</span>
+      <span>MongoDB</span>
+      <span>HTML5</span>
+      <span>CSS3</span>
+      <span>PostgreSQL</span>
+      <span>React Native</span>
+      <span>Figma</span>
+      <span>Trello</span>
     </div>
   </section>
 
   <!-- Projetos -->
   <section id="projetos" class="projetos">
-    <h2>Meus Projetos</h2>
+    <h2>Projetos</h2>
+    <article class="projeto-pessoal">
+      <div><p class="category">Projeto pessoal</p><h3>Magni Dashboard</h3><p>Criei o Magni Dashboard para acompanhar meus treinos, estudos e leituras em um só lugar. O painel resume as atividades da semana e mostra meu progresso nas metas diárias e mensais.</p></div><img src="img/magni.png" alt="Interface do Magni Dashboard" loading="lazy">
+    </article>
+  </section>
 
+  <!-- Acadêmicos -->
+  <section id="academicos" class="academicos">
+    <h2>Acadêmicos</h2>
     <div class="carousel">
       <!-- Botões -->
-      <button class="prev">&#10094;</button>
-      <button class="next">&#10095;</button>
+      <button type="button" class="prev" aria-label="Projeto acadêmico anterior">&#10094;</button>
+      <button type="button" class="next" aria-label="Próximo projeto acadêmico">&#10095;</button>
 
       <!-- Container de slides -->
       <div class="slides-container">
         <div class="slide active">
-          <img src="./img/njord.png" alt="Projeto 1">
-          <p>Njord é uma plataforma moderna de monitoramento climático desenvolvida para oferecer informações precisas e acessíveis sobre as condições meteorológicas da região. Com foco na segurança dos navegantes e na confiabilidade dos dados, a aplicação une tecnologia e usabilidade para facilitar a tomada de decisões em tempo real.
+          <h3>AprendizaVest</h3>
+          <p class="semestre-abp">ABP 1DSM – 1º Sem. 2024</p>
+          <p>O AprendizaVest foi meu primeiro projeto no curso de DSM. Nele, aprendi como a interface (front-end), a lógica do servidor (back-end) e um banco de dados relacional trabalham juntos em uma aplicação web.</p>
+          <p><a href="https://github.com/gjulianni/AprendizaVest">Repositório do AprendizaVest</a></p>
         </div>
 
         <div class="slide">
-          <img src="./img/ceres.png" alt="Projeto 2">
-          <p>Site voltado para nutrição que oferece uma experiência de resultados incríveis. A plataforma foi projetada para ser intuitiva e acessível, permitindo que os usuários sejam auxiliados e melhorem seus hábitos de alimentação, contribuindo assim para uma melhor qualidade de vida e bem-estar.
+          <h3>Ceres</h3>
+          <p class="semestre-abp">ABP 2DSM – 2º Sem. 2024</p>
+          <p>Site voltado para nutrição que oferece uma experiência de resultados incríveis. A plataforma foi projetada para ser intuitiva e acessível, permitindo que os usuários sejam auxiliados e melhorem seus hábitos de alimentação, contribuindo assim para uma melhor qualidade de vida e bem-estar.</p>
+          <p><a href="https://github.com/InovatechLabs/Ceres-Vita">Repositório do Ceres</a></p>
         </div>
 
+        <div class="slide">
+          <h3>Njord</h3>
+          <p class="semestre-abp">ABP 3DSM – 1º Sem. 2025</p>
+          <p>Njord é uma plataforma moderna de monitoramento climático desenvolvida para oferecer informações precisas e acessíveis sobre as condições meteorológicas da região. Com foco na segurança dos navegantes e na confiabilidade dos dados, a aplicação une tecnologia e usabilidade para facilitar a tomada de decisões em tempo real.</p>
+          <p><a href="https://github.com/InovatechLabs/NJORD">Repositório do Njord</a></p>
+        </div>
+
+        <div class="slide">
+          <h3>Safe Temp</h3>
+          <p class="semestre-abp">ABP 4DSM – 2º Sem. 2025</p>
+          <p>O Safe Temp usa dispositivos conectados à Internet das Coisas (IoT) para monitorar as condições das estufas da Fatec.</p>
+          <p><a href="https://github.com/InovatechLabs/SafeTemp">Repositório do Safe Temp</a></p>
+        </div>
+
+        <div class="slide">
+          <h3>Field Vision</h3>
+          <p class="semestre-abp">ABP 5DSM – 1º Sem. 2026</p>
+          <p>O Field Vision permite acompanhar o desempenho esportivo dos atletas ao longo do tempo.</p>
+          <p><a href="https://github.com/InovatechLabs/FieldVision">Repositório do Field Vision</a></p>
+        </div>
+
+        <div class="slide">
+          <h3>ChatBot Procon</h3>
+          <p class="semestre-abp">ABP 6DSM – 2º Sem. 2026</p>
+          <p>O ChatBot Procon orienta consumidores pelo WhatsApp. Pelo chat, o cidadão pode tirar dúvidas sobre relações de consumo, agendar um atendimento ou pedir para falar com um atendente.</p>
+          <p class="actions">
+            <a href="https://github.com/InovatechLabs/chatbot-procon">Repositório do ChatBot Procon</a>
+            <a class="btn" href="https://youtu.be/sz-J6GTVbF4">assista à apresentação</a>
+          </p>
         </div>
       </div>
     </div>
@@ -93,11 +144,12 @@
   <section id="contato" class="contato">
     <h2>Contato</h2>
     <div class="redes">
-      <a href="https://www.linkedin.com/in/pauloabueno/">LinkedIn</a> |
-      <a href="https://github.com/oneubp">GitHub</a>
+      <a href="https://www.linkedin.com/in/pauloabueno/">LinkedIn ↗</a>
+      <a href="https://github.com/oneubp">GitHub ↗</a>
     </div>
   </section>
 
+  </main>
   <!-- Rodapé -->
   <footer>
     <p>© 2025 Paulo Bueno</p>
