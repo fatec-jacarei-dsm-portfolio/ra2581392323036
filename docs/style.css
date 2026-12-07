@@ -64,6 +64,7 @@ h1 em { display: block; font: italic 1.05em/.98 Georgia,serif; color: var(--acce
 .slide { display: none; max-width: 74ch; }
 .slide.active { display: flex; flex-direction: column; align-items: start; animation: appear .32s ease-out; }
 .slide .semestre-abp { order: -1; }
+.slide h4 { margin: 18px 0 4px; font-size: 1rem; }
 .slide p:last-child { margin-top: 16px; font-weight: 650; color: var(--ink); }
 .contato { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; padding: clamp(24px,4vw,50px); background: var(--navy); color: #fff; border-radius: 20px; }
 .redes a { border: 1px solid #94aacc; }
